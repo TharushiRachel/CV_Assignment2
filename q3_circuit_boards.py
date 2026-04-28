@@ -166,17 +166,6 @@ def main() -> None:
         f"{n_inl} RANSAC inlier correspondences out of {n_tot} putative matches; more inliers usually "
         f"imply a better-supported transform."
     )
-    print("\n--- Discussion ---")
-    print(
-        "ORB + RANSAC spreads uncertainty over many matches, so the estimated homography is usually "
-        "more stable and the warp/diff generally cleaner than a fit from only six point pairs, "
-        "unless those six are chosen very carefully. Manual points on sharp corners can be sub-pixel "
-        "accurate; a single bad click skews a small system badly, whereas many noisy features tend "
-        "to average. Limitations: a homography is exact only for a plane with fixed viewpoint motion; "
-        "parallax from height relief or a non-planar object breaks the model and shows as residual "
-        "structure in the difference image. If manual_points.npz is auto-seeded from ORB, replace "
-        "it with your own correspondences for the hand-marked part of the hand-in."
-    )
 
 
 if __name__ == "__main__":

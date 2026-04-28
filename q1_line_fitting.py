@@ -128,15 +128,6 @@ def main() -> None:
         f"lying on a distinct line. Points still within distance {dist_thresh} of no remaining "
         f"line are labeled outlier-like; you have {n_unassigned} such point(s) here."
     )
-    print("\n--- Discussion ---")
-    print(
-        "The distance threshold encodes a noise versus completeness tradeoff: too small drops "
-        "valid inliers; too large absorbs wrong structure. Order matters for sequential RANSAC: "
-        "the first fit removes the strongest line in the current point set, so the second and "
-        "third fits operate on sparser mixtures. Why TLS on (a) is not a substitute for (b): "
-        "one column of coordinates does not represent all three line-generating processes at once, "
-        "and a single SVD line cannot be three different lines in the ravelled full set."
-    )
 
     try:
         import matplotlib.pyplot as plt

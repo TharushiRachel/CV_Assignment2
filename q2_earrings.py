@@ -110,15 +110,6 @@ def main() -> None:
         "apparent width and height, and the larger of the two is a practical proxy for visible "
         "hoop diameter (not a true 3-D diameter unless the ring is fronto-parallel)."
     )
-    print("\n--- Discussion ---")
-    print(
-        "Systematic error sources: (1) segmentation — Otsu is global; shadows, highlights, or hair "
-        "change the mask and the bbox. (2) The bbox is axis-aligned, not a minimal rotated box around "
-        "a tilted hoop. (3) Out-of-focus blur or perspective foreshortening changes apparent size. "
-        "Splitting left/right by image midline assumes the pair is separated horizontally; it fails "
-        "if the subjects overlap. Report earring size as an estimate with this imaging chain, not "
-        "a metrology-grade measurement."
-    )
 
 
 if __name__ == "__main__":
