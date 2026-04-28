@@ -1,9 +1,3 @@
-"""
-IT5437 Assignment 2 — Question 1: TLS on first line; sequential RANSAC for three lines.
-
-Uses the same flattening as the assignment handout (row-major ravel of X_cols/Y_cols).
-"""
-
 from __future__ import annotations
 
 import numpy as np

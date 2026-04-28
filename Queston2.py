@@ -1,10 +1,3 @@
-"""
-IT5437 Assignment 2 — Question 2: Physical size of earrings from imaging geometry.
-
-Thin-lens model: 1/f = 1/u + 1/v with f = 8 mm, object distance u = 720 mm.
-Pixel pitch = 2.2 µm. Earring extent in pixels measured from earrings.jpg via Otsu mask.
-"""
-
 from __future__ import annotations
 
 import numpy as np
